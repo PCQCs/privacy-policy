@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>경조사 장부 - 개인정보처리방침</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #4a6572;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #90caf9;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+        "Pretendard", "Malgun Gothic", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+      color: var(--accent);
+    }
+    .meta {
+      margin: 0 0 24px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 1.1rem;
+    }
+    p, ul {
+      margin: 0 0 12px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>경조사 장부 개인정보처리방침</h1>
+    <p class="meta">패키지명: com.pcqcs.gyeongjo · 시행일: 2026년 12월 14일</p>
+
+    <h2>1. 수집하는 개인정보 항목</h2>
+    <p>
+      '경조사 장부'(이하 '앱')는 별도의 회원가입이나 로그인을 제공하지 않으며,
+      사용자의 어떠한 개인정보도 외부 서버로 수집·전송·저장하지 않습니다.
+    </p>
+
+    <h2>2. 데이터의 저장 및 보관</h2>
+    <p>
+      사용자가 앱에 입력하는 이름, 관계, 경조사 내역, 금액, 날짜, 메모 등의
+      모든 데이터는 오직 사용자의 기기 내부 저장소(SQLite 데이터베이스)에만 저장됩니다.
+      앱은 인터넷 권한(<code>INTERNET</code>)을 사용하지 않으며, 제3자 분석 도구(Analytics)나
+      광고 SDK를 포함하지 않습니다.
+    </p>
+
+    <h2>3. 데이터 백업 및 삭제</h2>
+    <ul>
+      <li>사용자는 앱 내 <strong>백업 저장 / 내보내기</strong> 기능을 통해 데이터를 CSV 파일로 직접 내보내고 관리할 수 있습니다.</li>
+      <li>앱 내 <strong>모든 데이터 삭제</strong> 기능을 사용하거나 기기에서 앱을 삭제하면 기기 내부에 저장된 모든 기록이 즉시 삭제됩니다.</li>
+    </ul>
+
+    <h2>4. 개인정보처리방침의 변경</h2>
+    <p>
+      본 방침이 변경되는 경우 앱 업데이트 또는 스토어 공지를 통해 안내합니다.
+    </p>
+
+    <footer>
+      문의처: (여기에 개발자 이메일 주소를 입력해 주세요)
+    </footer>
+  </main>
+</body>
+</html>
